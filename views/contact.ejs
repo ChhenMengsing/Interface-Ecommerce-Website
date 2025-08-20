@@ -1,0 +1,17 @@
+<%- include("partials/header.ejs") %>
+
+<h1>Contact Me</h1>
+
+<% if (locals.infoData){ %>
+  <p>Successfull for comeplete information</p>
+<% } else { %>
+  <form action="/contact" method="POST">
+    <input name="name" type="text" class="feedback-input" placeholder="Name" name="fullName" />
+    <input name="email" type="text" class="feedback-input" placeholder="Email" name="email"/>
+    <textarea name="text" class="feedback-input" placeholder="Comment" name="comment"></textarea>
+    <input type="submit" value="SUBMIT" />
+  </form>
+<%}%>
+
+
+<%- include("partials/footer.ejs") %>

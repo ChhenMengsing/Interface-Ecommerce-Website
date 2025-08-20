@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link rel="stylesheet" href="/ProjectEcomerce/public/styles/content.css">
+    <link rel="stylesheet" href="/ProjectEcomerce/public/styles/layout.css">
+</head>
+
+<body>
+    <!-- Header Section -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-none" style="padding: 17px 16px;">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+                    <div class="fw-bold text-uppercase text-lg text-dark ">Sell<span class="text-primary">.</span></div>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse navbar-collapse " id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0 navbar-nav mx-auto ">
+        <!-- home list -->
+        <li class="nav-item dropdown">
+         <a class="nav-link" id="homeDropdownMenuLink" href="index.html" data-bs-target="#" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="true">
+                   Home   </a>
+        </li>
+        <!-- Shop list -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" id="categoryDropdownMenuLink" href="category.html" data-bs-target="#" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="true">Shop</a>
+                <div class="dropdown-menu dropdown-menu-animated " aria-labelledby="categoryDropdownMenuLink" data-bs-popper="static">
+                  <a class="dropdown-item" href="category.html">Category - left sidebar   </a><a class="dropdown-item" href="category-right.html">Category - right sidebar   </a><a class="dropdown-item" href="category-no-sidebar.html">Category - no sidebar   </a><a class="dropdown-item" href="category-full.html">Category - full width   </a><a class="dropdown-item" href="category-masonry.html">Category - masonry items   </a><a class="dropdown-item" href="category-banner.html">Category - w/ banner   </a><a class="dropdown-item" href="detail.html">Product detail   </a><a class="dropdown-item" href="detail-2.html">Product detail - v.2   </a><a class="dropdown-item" href="detail-3.html">Product detail - v.3 <span class="badge badge-warning ms-1">New</span>   </a>
+                </div>
+              </li>
+            
+        <!-- Template Section -->
+        <li class="nav-item dropdown position-static"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">Template</a>
+                <div class="dropdown-menu dropdown-menu-animated megamenu py-lg-0">
+                  <div class="row">
+                    <div class="col-lg-9">
+                      <div class="row p-3 pe-lg-0 ps-lg-5 pt-lg-5">
+                        <div class="col-lg-3">
+                          <!-- Megamenu list-->
+                          <h6 class="text-uppercase">Homepage</h6>
+                          <ul class="megamenu-list list-unstyled">
+                            <li class="megamenu-list-item">
+                              <a class="megamenu-list-link" href="index.html">Fullscreen home + Lookbook   </a>
+                            </li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="index2.html">Split-screen home   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="index3.html">Classic home   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="index4.html">Parallax sections  <span class="badge bg-warning ms-1">New</span>   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="index5.html">Slider + Broken grid  <span class="badge bg-warning ms-1">New</span>   </a></li>
+                          </ul>
+                          <!-- Megamenu list-->
+                          <h6 class="text-uppercase">Shop</h6>
+                          <ul class="megamenu-list list-unstyled">
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="category.html">Category - left sidebar   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="category-right.html">Category - right sidebar   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="category-no-sidebar.html">Category - no sidebar   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="category-full.html">Category - full width   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="category-masonry.html">Category - masonry items   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="category-banner.html">Category - w/ banner   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="detail.html">Product detail   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="detail-2.html">Product detail - v.2   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="detail-3.html">Product detail - v.3 <span class="badge bg-warning ms-1">New</span>   </a></li>
+                          </ul>
+                        </div>
+                        <div class="col-lg-3">
+                          <!-- Megamenu list-->
+                          <h6 class="text-uppercase">Order process</h6>
+                          <ul class="megamenu-list list-unstyled">
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="cart.html">Shopping cart   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="cart-2.html">Shopping cart - v. 2 <span class="badge bg-warning ms-1">New</span>   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="checkout1.html">Checkout 1 - Address   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="checkout2.html">Checkout 2 - Delivery   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="checkout3.html">Checkout 3 - Payment   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="checkout4.html">Checkout 4 - Review     </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="checkout5.html">Checkout 5 - Confirmation   </a></li>
+                          </ul>
+                          <!-- Megamenu list-->
+                          <h6 class="text-uppercase">Blog</h6>
+                          <ul class="megamenu-list list-unstyled">
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="blog.html">Blog   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="post.html">Post   </a></li>
+                          </ul>
+                        </div>
+                        <div class="col-lg-3">
+                          <!-- Megamenu list-->
+                          <h6 class="text-uppercase">Pages</h6>
+                          <ul class="megamenu-list list-unstyled">
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="about.html">About us <span class="badge bg-warning ms-1">New</span>   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="about-2.html">About us v.2 <span class="badge bg-warning ms-1">New</span>   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="contact.html">Contact   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="contact-2.html">Contact v.2   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="text.html">Text page   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="faq.html">F.A.Q.s   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="coming-soon.html">Coming soon   </a></li>
+                          </ul>
+                          <!-- Megamenu list-->
+                          <h6 class="text-uppercase">Customer</h6>
+                          <ul class="megamenu-list list-unstyled">
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="customer-login.html">Login/sign up   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="customer-orders.html">Orders   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="customer-order.html">Order detail   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="customer-addresses.html">Addresses   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="customer-account.html">Profile   </a></li>
+                          </ul>
+                        </div>
+                        <div class="col-lg-3">
+                          <!-- Megamenu list-->
+                          <h6 class="text-uppercase">Documentation</h6>
+                          <ul class="megamenu-list list-unstyled">
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="docs/docs-introduction.html">Introduction   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="docs/docs-directory-structure.html">Directory structure   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="docs/docs-gulp.html">Gulp   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="docs/docs-customizing-css.html">Customizing CSS   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="docs/docs-credits.html">Credits   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="docs/docs-changelog.html">Changelog   </a></li>
+                          </ul>
+                          <!-- Megamenu list-->
+                          <h6 class="text-uppercase">Components</h6>
+                          <ul class="megamenu-list list-unstyled">
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="docs/components-bootstrap.html">Bootstrap   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="docs/components-sell.html">Theme   </a></li>
+                            <li class="megamenu-list-item"><a class="megamenu-list-link" href="component-variants/header.html">Header variants <span class="badge bg-warning ms-1">New</span>   </a></li>
+                          </ul>
+                        </div>
+                      </div>
+                      <div class="row megamenu-services d-none d-lg-flex">
+                        <div class="col-xl-3 col-lg-6 d-flex">
+                          <div class="megamenu-services-item">
+                            <svg class="svg-icon megamenu-services-icon">
+                              <use xlink:href="#delivery-time-1"> </use>
+                            </svg>
+                            <div>
+                              <h6 class="text-uppercase">Free shipping &amp; return</h6>
+                              <p class="mb-0 text-muted text-sm">Free Shipping over $300</p>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col-xl-3 col-lg-6 d-flex">
+                          <div class="megamenu-services-item">
+                            <svg class="svg-icon megamenu-services-icon">
+                              <use xlink:href="#money-1"> </use>
+                            </svg>
+                            <div>
+                              <h6 class="text-uppercase">Money back guarantee</h6>
+                              <p class="mb-0 text-muted text-sm">30 Days Money Back</p>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col-xl-3 col-lg-6 d-flex">
+                          <div class="megamenu-services-item">
+                            <svg class="svg-icon megamenu-services-icon">
+                              <use xlink:href="#customer-support-1"> </use>
+                            </svg>
+                            <div>
+                              <h6 class="text-uppercase">020-800-456-747</h6>
+                              <p class="mb-0 text-muted text-sm">24/7 Available Support</p>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col-xl-3 col-lg-6 d-flex">
+                          <div class="megamenu-services-item">
+                            <svg class="svg-icon megamenu-services-icon">
+                              <use xlink:href="#secure-payment-1"> </use>
+                            </svg>
+                            <div>
+                              <h6 class="text-uppercase">Secure Payment</h6>
+                              <p class="mb-0 text-muted text-sm">Secure Payment</p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-lg-3 d-none d-lg-block position-relative"><img class="bg-image" src="https://d19m59y37dris4.cloudfront.net/sell/2-0-1/img/megamenu.jpg" alt=""></div>
+                  </div>
+                </div>
+              </li>
+              <!-- Drop down section  -->
+                <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" id="navbarDropdownMenuLink" href="#" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="true">Dropdown</a>
+                <ul class="dropdown-menu dropdown-menu-animated " aria-labelledby="navbarDropdownMenuLink" data-bs-popper="static">
+                  <li><a class="dropdown-item" href="#">Action</a></li>
+                  <li><a class="dropdown-item" href="#">Another action</a></li>
+                  <li class="dropdown-submenu"><a class="dropdown-item dropdown-toggle" id="navbarDropdownMenuLink2" href="#" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Dropdown link</a>
+                    <ul class="dropdown-menu dropdown-menu-animated" aria-labelledby="navbarDropdownMenuLink2">
+                      <li><a class="dropdown-item" href="#">Action</a></li>
+                      <li class="dropdown-submenu"><a class="dropdown-item dropdown-toggle" id="navbarDropdownMenuLink3" href="#" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Another action</a>
+                        <ul class="dropdown-menu dropdown-menu-animated" aria-labelledby="navbarDropdownMenuLink3">
+                          <li><a class="dropdown-item" href="#">Action</a></li>
+                          <li><a class="dropdown-item" href="#">Action</a></li>
+                          <li><a class="dropdown-item" href="#">Action</a></li>
+                          <li><a class="dropdown-item" href="#">Action</a></li>
+                        </ul>
+                      </li>
+                      <li class="dropdown-submenu"><a class="dropdown-item dropdown-toggle" id="navbarDropdownMenuLink4" href="#" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Another action</a>
+                        <ul class="dropdown-menu dropdown-menu-animated" aria-labelledby="navbarDropdownMenuLink4">
+                          <li><a class="dropdown-item" href="#">Action</a></li>
+                          <li><a class="dropdown-item" href="#">Action</a></li>
+                          <li><a class="dropdown-item" href="#">Action</a></li>
+                          <li><a class="dropdown-item" href="#">Action</a></li>
+                        </ul>
+                      </li>
+                      <li><a class="dropdown-item" href="#">Something else here</a></li>
+                    </ul>
+                  </li>
+                  <li class="dropdown-submenu"><a class="dropdown-item dropdown-toggle" id="navbarDropdownMenuLink5" href="#" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Dropdown link</a>
+                    <ul class="dropdown-menu dropdown-menu-animated" aria-labelledby="navbarDropdownMenuLink5">
+                      <li><a class="dropdown-item" href="#">Action                    </a></li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+              <!-- contact section  -->
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a>
+              </li>
+
+        
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false" >
+            Services
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+      </ul>
+      <form class="d-flex">
+        <input class="form-control me-2" type="search" placeholder="Postcode" aria-label="Search">
+        <button class="btn btn-outline-success" type="submit">Check</button>
+      </form>
+    </div>
+  </div>
+</nav>
+  <!-- Slideshow -->
+
+  <div class="owl-item active" >
+    <div id="myCarousel" class="carousel slide item d-flex align-items-end bg-gray-100 light-overlay light-overlay-md-0  " style="padding-top: 20px; height: 680.112px;" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" style="background-color: rgb(56, 56, 56);" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1" style="background-color: rgb(46, 46, 46);" aria-label="Slide 2" class="active" aria-current="true"></button>
+            <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2" style="background-color: black;" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <!-- slide show 1 -->
+            <div class="carousel-item row py-3" >
+                <svg class="bd-placeholder-img  circle-slider-bg " style="object-fit: cover; margin-left:14px; height: 640px; background: right bottom url(https://d19m59y37dris4.cloudfront.net/sell/2-0-1/img/slider/circle-slider-3.jpg) no-repeat; " width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="xMidYMid slice" focusable="false">
+                 <rect width="100%" height="100%" fill="none"></rect>
+                </svg>
+                <div class="container w-100 ">
+                    <div class="carousel-caption col-lg-8 py-md-5 py-lg-7 overlay-content text-md-end">
+                        <div class="col-lg-8 py-md-5 py-lg-7 overlay-content">
+                            <h5 class="text-uppercase text-danger mb-3 letter-spacing-5"> Special</h5>
+                            <h2 class="mb-3 black-text" >Ethnic blouses</h2>
+                            <p class="lead mb-4 black-text">Lorem ipsum dolor sit amet.<br>Consectetur adipisicing elit.</p>
+                            <p> <a class="btn btn-outline-dark" href="category.html">View collection</a></p>
+                        </div>
+            
+                    </div>
+                </div>
+            </div>
+            <!-- slideshow 2 -->
+            
+             <div class="carousel-item active row py-3">
+                <svg class="bd-placeholder-img container circle-slider-bg " style="object-fit: cover; margin-left:14px; height: 640px; background: left bottom url('/ProjectEcomerce/public/images/circle-slider-2\ \(1\).jpg') no-repeat;  " width="100%" height="100%"  xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="xMidYMid slice" focusable="false">
+                 <rect width="100%" height="100%" fill="none"></rect>
+                </svg>
+
+             <div class="container  w-100" >
+                    <div class="carousel-caption col-lg-6 py-md-5 py-lg-7 ms-lg-auto text-md-end overlay-content">
+                        <h5 class="text-uppercase text-info mb-3 letter-spacing-5"> Just arrived</h5>
+                        <h2 class="mb-3 black-text">Tigerrrs College Jackets</h2>
+                        <p class="lead mb-4 black-text">Lorem ipsum dolor sit amet.<br>Consectetur adipisicing elit.</p>
+                        <p> <a class="btn btn-outline-dark" href="category.html">View collection</a></p>
+                    </div>
+             </div>
+            </div>
+
+ 
+
+            <!-- slideshow 3 -->
+            <div class="carousel-item row py-3">
+                <svg class="bd-placeholder-img container circle-slider-bg " style=" object-fit: cover; margin-left:14px;height:640px; background: right bottom url('/ProjectEcomerce/public/images/circle-slider-1.jpg') no-repeat; " width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="xMidYMid slice" focusable="false">
+                 <rect width="100%" height="100%" fill="none"></rect>
+                </svg>
+                <div class="container w-100 ">
+                    <div class="carousel-caption text-start container circle-slider-bg row py-5 ">
+                        <div class="col-lg-8 py-md-5 py-lg-7 overlay-content">
+                            <h5 class="text-uppercase text-muted mb-3 letter-spacing-5"> Special</h5>
+                            <h2 class="mb-3 black-text">Autumn-colour coats</h2>
+                            <p class="lead mb-4 black-text">Lorem ipsum dolor sit amet.<br>Consectetur adipisicing elit.</p>
+                            <p> <a class="btn btn-outline-dark" href="category.html">View collection</a></p>
+                        </div>
+            
+                    </div>
+                </div>
+            </div>
+    
+            <button class="carousel-control-prev " type="button" data-bs-target="#myCarousel"  data-bs-slide="prev" >
+             <img src="/images/prev-dark.svg" alt="" width="50">
+            </button>
+            <button class="carousel-control-next o" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
+             <img src="/images/next-dark.svg" alt="" width="50">
+            </button>
+        </div>
+    </div>
+  
+<!-- infomation section -->
+    <div class="py-6" >
+      <div class="container">
+        <div class="row">
+          <div class="col-xl-8 mb-5">
+            <p class="text-uppercase text-muted fw-bold mb-1">Top choices</p>
+            <h3>Popular this week</h3>
+            <p class="lead text-muted">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.    </p>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-md-4 mb-4 mb-md-6 pt-lg-3">
+            <a href="detail-2.html">
+              <img class="img-fluid" src="/ProjectEcomerce/public/images/artboard-bag.jpg" alt=""></a>
+            <div class="px-4 position-relative z-index-2 mt-n3" style="margin-top:-19px;">
+              <a class="text-dark text-decoration-none" href="detail-2.html">
+                <h3 style="font-size:28.8px;font-weight: 700;">Black<br>canvas<br>bag     </h3>
+                <p class="text-muted">$39.90</p></a>
+              <p> <a class="btn btn-link text-dark text-decoration-none px-0" href="detail-2.html"> Shop now                       </a></p>
+            </div>
+          </div>
+          <div class="col-md-6 ms-auto mb-4 mb-md-5" >
+            <div class="position-absolute z-index-5 py-6" style="margin-top: 6rem;margin-bottom: 6rem; z-index: 5;">
+              <a class="text-dark text-decoration-none" href="detail.html" style="margin-left: -20px;">
+                <h1 style="font-size:48.8px;font-weight: 700;">Sweaters<br>for<br>her</h1>
+                <p class="text-muted" style="font-size: 14.4px;font-weight: 400;">$39.90</p></a>
+              <p> 
+                <a class="btn btn-link text-dark text-decoration-none px-0" href="detail.html"> Shop now</a>
+              </p>
+            </div>
+            <div class="ms-6 ">
+              <a href="detail.html" style="margin-left: 96px;">
+                <img class="img-fluid" src="https://d19m59y37dris4.cloudfront.net/sell/2-0-1/img/photo/matthew-kane-365718-unsplash-gray-square.jpg" alt="">
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- section 2 -->
+      <div class="container " style="padding-top: 96px;">
+        <div class="row">
+          <div class="col-lg-8 mb-4 mb-lg-5">
+            <div class="position-absolute z-index-5 py-6" style="margin-top: 6rem; margin-bottom: 6rem; z-index: 5;">
+              <a class="text-dark text-decoration-none" href="detail-2.html">
+                <h2 style="font-size:43.2px; font-weight:700 ;color: rgb(52, 58, 64);">Skeleton<br>Tees<br></h2>
+                <p class="text-muted" style="font-size:14.4px; color: rgb(134, 142, 150);">$39.90</p></a>
+              <p> <a class="btn btn-link text-dark text-decoration-none px-0" href="detail-2.html"> Shop now                        </a></p>
+            </div>
+            <div class="ms-6"><a href="detail-2.html">
+              <img class="img-fluid" src="/ProjectEcomerce/public/images/ian-dooley-347968-unsplash.jpg" alt="" style="margin-left: 105px;"></a></div>
+          </div>
+          <div class="col-lg-4 ms-auto pt-lg-6 mb-4 mb-lg-5" style="padding-top: 95px;">
+            <a class="text-dark text-decoration-none" href="detail.html">
+              <img class="img-fluid" src="https://d19m59y37dris4.cloudfront.net/sell/2-0-1/img/product/artboard-sunglasses.jpg" alt=""></a>
+            <div class="px-4 position-relative z-index-2 mt-n3" style="margin-top: -1.5rem;">
+              <a class="text-dark text-decoration-none" href="detail.html">
+                <h3>Retro<br>sunglasses</h3>
+                <p class="text-muted">$39.90</p></a>
+              <p> <a class="btn btn-link text-dark text-decoration-none px-0"> Shop now     </a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 3 -->
+       <div class="container " style=" padding-bottom: 96px;">
+        <div class="row">
+          <div class="col-lg-3 pt-lg-3 mb-4 mb-lg-5"><a href="detail-2.html">
+            <img class="img-fluid" src="https://d19m59y37dris4.cloudfront.net/sell/2-0-1/img/product/artboard-watch.jpg" alt="">
+          </a>
+            <div class="px-4 position-relative z-index-2 mt-n3" style="margin-top: -20px;">
+              <a class="text-dark text-decoration-none" href="detail-2.html">
+                <h3 style="font-size:28.8px; font-weight: 700; " >Swiss<br>All<br>Black     </h3>
+                <p class="text-muted">$149.90</p></a>
+              <p> <a class="btn btn-link text-dark text-decoration-none px-0" href="detail-2.html"> Shop now                       </a></p>
+            </div>
+          </div>
+          <div class="col-lg-8 ms-auto">
+            <div class="position-absolute z-index-5 py-6">
+              <a class="text-dark text-decoration-none" href="detail.html">
+                <h2 style="font-size:43.2px; font-weight: 700;">Ethnic<br>design<br>everywhere     </h2>
+                <p class="text-muted">$39.90</p></a>
+              <p> 
+                <a class="btn btn-link text-dark text-decoration-none px-0" href="detail.html"> Shop now</a
+                  p>
+            </div>
+            <div class="ms-6">
+              <a href="detail.html">
+                <img class="img-fluid" src="https://d19m59y37dris4.cloudfront.net/sell/2-0-1/img/photo/serrah-galos-494279-unsplash-square.jpg" alt="" style="margin-left: 105px;"></a>
+              </div>
+          </div>
+        </div>
+       </div>
+
+       <!-- section 4 -->
+        <section class="bg-danger" >
+          <div class="container" style="margin-left: 96.400px; margin-right: 96.400px;" >
+            <div class="row" style="margin-left: -12px; margin-right: -12px;">
+              <div class="col-lg-6 text-white text-center py-7" style="padding-top: 128px; padding-bottom: 128px;">
+                <h2 class="display-4 text-uppercase mb-4">Final sales</h2>
+                <p class="mb-0">Up to</p>
+                <h2 class="display-1 fw-bold mb-3">70%</h2>
+                <p class="mb-5">* Free shipping on orders over $70.</p>
+                <p><a class="btn btn-outline-light" href="#">Shop now</a></p>
+              </div>
+              <div class="col-lg-6" style="background: right bottom url(https://d19m59y37dris4.cloudfront.net/sell/2-0-1/img/photo/sale-circle.jpg) no-repeat; background-size: contain;"></div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  <!-- Footer Section -->
+    <footer class="main-footer">
+      <!-- Main block - menus, subscribe form-->
+      <div class="py-6 bg-gray-300 text-muted" style="background-color: rgb(222, 226, 230);"> 
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-4 mb-5 mb-lg-0">
+              <div class="fw-bold text-uppercase text-lg text-dark mb-3">Sell<span class="text-primary">.</span></div>
+              <p style="font-size:14.4px; color:rgb(134, 142, 150);">Lorem ipsum dolor sit amet, consectetur adipisicing.</p>
+              <ul class="list-inline">
+                <li class="list-inline-item">
+                  <a class="text-muted text-primary-hover" href="#" target="_blank" title="twitter">
+                  <i class="fab fa-twitter"></i>
+                </a>
+              </li>
+                <li class="list-inline-item"><a class="text-muted text-primary-hover" href="#" target="_blank" title="facebook"><i class="fab fa-facebook"></i></a></li>
+                <li class="list-inline-item"><a class="text-muted text-primary-hover" href="#" target="_blank" title="instagram"><i class="fab fa-instagram"></i></a></li>
+                <li class="list-inline-item"><a class="text-muted text-primary-hover" href="#" target="_blank" title="pinterest"><i class="fab fa-pinterest"></i></a></li>
+                <li class="list-inline-item"><a class="text-muted text-primary-hover" href="#" target="_blank" title="vimeo"><i class="fab fa-vimeo"></i></a></li>
+              </ul>
+            </div>
+            <div class="col-lg-2 col-md-6 mb-5 mb-lg-0">
+              <h6 class="text-uppercase text-dark mb-3">Shop</h6>
+              <ul class="list-unstyled">
+                <li> <a class="text-muted" href="#">For Women</a></li>
+                <li> <a class="text-muted" href="#">For Men</a></li>
+                <li> <a class="text-muted" href="#">Stores</a></li>
+                <li> <a class="text-muted" href="#">Our Blog</a></li>
+                <li> <a class="text-muted" href="#">Shop</a></li>
+              </ul>
+            </div>
+            <div class="col-lg-2 col-md-6 mb-5 mb-lg-0">
+              <h6 class="text-uppercase text-dark mb-3">Company</h6>
+              <ul class="list-unstyled">
+                <li> <a class="text-muted" href="#">Login</a></li>
+                <li> <a class="text-muted" href="#">Register</a></li>
+                <li> <a class="text-muted" href="#">Wishlist</a></li>
+                <li> <a class="text-muted" href="#">Our Products</a></li>
+                <li> <a class="text-muted" href="#">Checkouts</a></li>
+              </ul>
+            </div>
+            <div class="col-lg-4">
+              <h6 class="text-uppercase text-dark mb-3">Daily Offers &amp; Discounts</h6>
+              <p class="mb-3"> Lorem ipsum dolor sit amet, consectetur adipisicing elit. At itaque temporibus.</p>
+              <form action="#" id="newsletter-form">
+                <div class="input-group mb-3">
+                  <input class="form-control bg-transparent border-secondary border-end-0" type="email" placeholder="Your Email Address" aria-label="Your Email Address" style="border-bottom-width:0.8px;border-bottom-style:solid;padding: 14px 12px;">
+                  <div class="input-group-append">
+                    <button class="btn btn-outline-secondary border-start-0" type="submit" > <i class="fa fa-paper-plane text-lg text-dark" style="padding: 12px; margin-right: 10px;"></i></button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Copyright section of the footer-->
+      <div class="py-4 fw-light bg-gray-800 text-gray-300">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-md-6 text-center text-md-start">
+              <p class="mb-md-0">© 2020 Your company.  All rights reserved.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    
+   
+  </body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</html>
